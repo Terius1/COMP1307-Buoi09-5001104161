@@ -1,0 +1,15 @@
+# Java / Maven
+target/
+*.class
+.idea/
+*.iml
+
+# .NET
+bin/
+obj/
+TestResults/
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
