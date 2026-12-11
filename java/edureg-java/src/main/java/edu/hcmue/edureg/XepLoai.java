@@ -8,7 +8,7 @@ public final class XepLoai {
         if (Double.isNaN(diem) || diem < 0.0 || diem > 10.0) {
             throw new IllegalArgumentException("Điểm không hợp lệ: " + diem);
         }
-        if (diem > 8.5) {
+        if (diem >= 8.5) {
             return "A";
         }
         if (diem >= 7.0) {
